@@ -1,14 +1,13 @@
 # WikiAtlas 游戏 Wiki 重写清单
 
 ## 进度总览
-- 全量：**263 部 · 81 个 IP**
-- 已入库：**263 部**
+- 全量：**269 部 · 82 个 IP**
+- 已入库：**269 部**
 - 待写：0 = 本代理 **0** + 另一代理 **0**（光环/刺客信条/半条命/双人合作）
-- 回推 GameAtlas 生产库：见 push-log/ 最近小结（`python3 scripts/push.py status`）。
 
 ## 约定
 - 结构 `<游戏IP>/<单作>_WIKI.md`；映射见 `index.json`；规范见 `/root/WikiAltas/skills`。
-- 执行说明 `WRITING-BRIEF.md`；派单 `scripts/dispatch.py`；自检 `scripts/qa.py`；远端同步 `scripts/sync.py`。
+- 执行说明 `WRITING-BRIEF.md`；派单模板 `DISPATCH.md`；自检 `scripts/qa.py`。
 
 ## 上古卷轴（2/2）
 - [x] **上古卷轴5：天际** — The Elder Scrolls V: Skyrim → `上古卷轴/上古卷轴5：天际_WIKI.md`
@@ -170,10 +169,10 @@
 - [x] **对马岛之魂** — Ghost of Tsushima → `对马岛之魂/对马岛之魂_WIKI.md`
 
 ## 尼尔（4/4）
-- [x] **龙背上的骑兵 1** — Drag-On Dragoon → `尼尔/龙背上的骑兵 1_WIKI.md`
 - [x] **尼尔：机械纪元** — NieR:Automata → `尼尔/尼尔：机械纪元_WIKI.md`
 - [x] **尼尔：人工生命(Ver1.22474487139)** — NieR Replicant ver.1.22474487139... → `尼尔/尼尔：人工生命(Ver1.22474487139)_WIKI.md`
 - [x] **龙背上的骑兵 3** — Drakengard3 → `尼尔/龙背上的骑兵 3_WIKI.md`
+- [x] **龙背上的骑兵 1** — Drag-On Dragoon → `尼尔/龙背上的骑兵 1_WIKI.md`
 
 ## 巫师（3/3）
 - [x] **巫师** — The Witcher → `巫师/巫师_WIKI.md`
@@ -434,3 +433,11 @@
 - [x] **黑手党** — Mafia → `黑手党/黑手党_WIKI.md`
 - [x] **黑手党2** — Mafia II → `黑手党/黑手党2_WIKI.md`
 - [x] **黑手党3** — Mafia III → `黑手党/黑手党3_WIKI.md`
+
+## 死亡之屋（6/6）
+- [x] **死亡之屋** — The House of the Dead → `死亡之屋/死亡之屋_WIKI.md`
+- [x] **死亡之屋2** — The House of the Dead 2 → `死亡之屋/死亡之屋2_WIKI.md`
+- [x] **死亡之屋3** — The House of the Dead III → `死亡之屋/死亡之屋3_WIKI.md`
+- [x] **死亡之屋4** — The House of the Dead 4 → `死亡之屋/死亡之屋4_WIKI.md`
+- [x] **死亡之屋：过度杀戮** — The House of the Dead: Overkill → `死亡之屋/死亡之屋：过度杀戮_WIKI.md`
+- [x] **死亡之屋：血色黎明** — The House of the Dead: Scarlet Dawn → `死亡之屋/死亡之屋：血色黎明_WIKI.md`

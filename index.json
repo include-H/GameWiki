@@ -2897,5 +2897,77 @@
   "release_date": "2003-09-11",
   "file": "尼尔/龙背上的骑兵 1_WIKI.md",
   "has_content": true
+ },
+ {
+  "public_id": null,
+  "title": "死亡之屋",
+  "title_alt": "The House of the Dead",
+  "series": "死亡之屋",
+  "ip": "死亡之屋",
+  "ga_year": null,
+  "release_date": "1997-03-01",
+  "file": "死亡之屋/死亡之屋_WIKI.md",
+  "has_content": true,
+  "note": "人工扩写（死亡之屋正传），不在 GameAtlas 生产库内；街机首发 1997-03，仅精确到月，日字段以 01 表示"
+ },
+ {
+  "public_id": null,
+  "title": "死亡之屋2",
+  "title_alt": "The House of the Dead 2",
+  "series": "死亡之屋",
+  "ip": "死亡之屋",
+  "ga_year": null,
+  "release_date": "1998-11-20",
+  "file": "死亡之屋/死亡之屋2_WIKI.md",
+  "has_content": true,
+  "note": "人工扩写（死亡之屋正传），不在 GameAtlas 生产库内；日本街机首发"
+ },
+ {
+  "public_id": null,
+  "title": "死亡之屋3",
+  "title_alt": "The House of the Dead III",
+  "series": "死亡之屋",
+  "ip": "死亡之屋",
+  "ga_year": null,
+  "release_date": "2002-12-19",
+  "file": "死亡之屋/死亡之屋3_WIKI.md",
+  "has_content": true,
+  "note": "人工扩写（死亡之屋正传），不在 GameAtlas 生产库内；日本街机首发"
+ },
+ {
+  "public_id": null,
+  "title": "死亡之屋4",
+  "title_alt": "The House of the Dead 4",
+  "series": "死亡之屋",
+  "ip": "死亡之屋",
+  "ga_year": null,
+  "release_date": "2005-12-30",
+  "file": "死亡之屋/死亡之屋4_WIKI.md",
+  "has_content": true,
+  "note": "人工扩写（死亡之屋正传），不在 GameAtlas 生产库内；日本街机首发"
+ },
+ {
+  "public_id": null,
+  "title": "死亡之屋：过度杀戮",
+  "title_alt": "The House of the Dead: Overkill",
+  "series": "死亡之屋",
+  "ip": "死亡之屋",
+  "ga_year": null,
+  "release_date": "2009-02-10",
+  "file": "死亡之屋/死亡之屋：过度杀戮_WIKI.md",
+  "has_content": true,
+  "note": "人工扩写（死亡之屋外传），不在 GameAtlas 生产库内；北美 Wii 首发"
+ },
+ {
+  "public_id": null,
+  "title": "死亡之屋：血色黎明",
+  "title_alt": "The House of the Dead: Scarlet Dawn",
+  "series": "死亡之屋",
+  "ip": "死亡之屋",
+  "ga_year": null,
+  "release_date": "2018-09-13",
+  "file": "死亡之屋/死亡之屋：血色黎明_WIKI.md",
+  "has_content": true,
+  "note": "人工扩写（死亡之屋正传第五部），不在 GameAtlas 生产库内；日本街机首发"
  }
 ]
