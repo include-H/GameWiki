@@ -1,8 +1,8 @@
 # WikiAtlas 游戏 Wiki 重写清单
 
 ## 进度总览
-- 全量：**269 部 · 82 个 IP**
-- 已入库：**269 部**
+- 全量：**321 部 · 126 个 IP**
+- 已入库：**321 部**
 - 待写：0 = 本代理 **0** + 另一代理 **0**（光环/刺客信条/半条命/双人合作）
 
 ## 约定
@@ -240,12 +240,13 @@
 - [x] **最后的生还者：第一章** — The Last of Us Part I → `最后的生还者/最后的生还者：第一章_WIKI.md`
 - [x] **最后的生还者：第二章** — The Last of Us Part II → `最后的生还者/最后的生还者：第二章_WIKI.md`
 
-## 最终幻想（5/5）
+## 最终幻想（6/6）
 - [x] **最终幻想7 重置版** — Final Fantasy VII Remake → `最终幻想/最终幻想7 重置版_WIKI.md`
 - [x] **最终幻想：核心危机 重聚** — Crisis Core: Final Fantasy VII Reunion → `最终幻想/最终幻想：核心危机 重聚_WIKI.md`
 - [x] **最终幻想16** — Final Fantasy XVI → `最终幻想/最终幻想16_WIKI.md`
 - [x] **最终幻想7 重生** — Final Fantasy VII Rebirth → `最终幻想/最终幻想7 重生_WIKI.md`
 - [x] **最终幻想1-6复刻版** — Final Fantasy I-VI Pixel Remaster → `最终幻想/最终幻想1-6复刻版_WIKI.md`
+- [x] **最终幻想III** — Final Fantasy III → `最终幻想/最终幻想III_WIKI.md`
 
 ## 最终幻想：新水晶神话（3/3）
 - [x] **最终幻想13** — Final Fantasy XIII → `最终幻想：新水晶神话/最终幻想13_WIKI.md`
@@ -441,3 +442,142 @@
 - [x] **死亡之屋4** — The House of the Dead 4 → `死亡之屋/死亡之屋4_WIKI.md`
 - [x] **死亡之屋：过度杀戮** — The House of the Dead: Overkill → `死亡之屋/死亡之屋：过度杀戮_WIKI.md`
 - [x] **死亡之屋：血色黎明** — The House of the Dead: Scarlet Dawn → `死亡之屋/死亡之屋：血色黎明_WIKI.md`
+
+## 吞食天地（4/4）
+- [x] **吞食天地II：赤壁之战** — 天地を喰らうII 赤壁の戦い / Warriors of Fate → `吞食天地/吞食天地II：赤壁之战_WIKI.md`
+- [x] **吞食天地** — Tenchi wo Kurau / Destiny of an Emperor → `吞食天地/吞食天地_WIKI.md`
+- [x] **吞食天地II 诸葛孔明传** — Tenchi wo Kurau II: Shokatsu Koumei Den → `吞食天地/吞食天地II 诸葛孔明传_WIKI.md`
+- [x] **吞食天地（街机版）** — 天地を喰らう / Dynasty Wars → `吞食天地/吞食天地_街机_WIKI.md`
+
+## 魂斗罗（1/1）
+- [x] **魂斗罗** — Contra → `魂斗罗/魂斗罗_WIKI.md`
+
+## 绿色兵团（1/1）
+- [x] **绿色兵团** — Green Beret / Rush'n Attack → `绿色兵团/绿色兵团_WIKI.md`
+
+## 火箭车（1/1）
+- [x] **火箭车** — Road Fighter → `火箭车/火箭车_WIKI.md`
+
+## 拳皇（2/2）
+- [x] **拳皇97** — The King of Fighters '97 → `拳皇/拳皇97_WIKI.md`
+- [x] **拳皇98** — The King of Fighters '98 → `拳皇/拳皇98_WIKI.md`
+
+## 超级马里奥（1/1）
+- [x] **超级马里奥兄弟3** — Super Mario Bros. 3 → `超级马里奥/超级马里奥兄弟3_WIKI.md`
+
+## 合金弹头（2/2）
+- [x] **合金弹头3** — Metal Slug 3 → `合金弹头/合金弹头3_WIKI.md`
+- [x] **合金弹头2/X** — Metal Slug 2 / Metal Slug X → `合金弹头/合金弹头2X_WIKI.md`
+
+## 塞尔达传说（1/1）
+- [x] **塞尔达传说** — The Legend of Zelda → `塞尔达传说/塞尔达传说_WIKI.md`
+
+## 银河战士（1/1）
+- [x] **银河战士** — Metroid → `银河战士/银河战士_WIKI.md`
+
+## 打鸭子（1/1）
+- [x] **打鸭子** — Duck Hunt → `打鸭子/打鸭子_WIKI.md`
+
+## 越野机车（1/1）
+- [x] **越野机车** — Excitebike → `越野机车/越野机车_WIKI.md`
+
+## 忍者龙剑传（2/2）
+- [x] **忍者龙剑传** — Ninja Gaiden → `忍者龙剑传/忍者龙剑传_WIKI.md`
+- [x] **忍者龙剑传II** — 忍者龍剣伝II 暗黒の邪神剣 / Ninja Gaiden II: The Dark Sword of Chaos → `忍者龙剑传/忍者龙剑传II_WIKI.md`
+
+## 洛克人（1/1）
+- [x] **洛克人2** — Mega Man 2 → `洛克人/洛克人2_WIKI.md`
+
+## 恶魔城（2/2）
+- [x] **恶魔城** — Castlevania → `恶魔城/恶魔城_WIKI.md`
+- [x] **恶魔城传说** — Castlevania III: Dracula's Curse → `恶魔城/恶魔城传说_WIKI.md`
+
+## 双截龙（1/1）
+- [x] **双截龙II** — Double Dragon II: The Revenge → `双截龙/双截龙II_WIKI.md`
+
+## 热血物语（1/1）
+- [x] **热血物语** — Downtown Nekketsu Monogatari / River City Ransom → `热血物语/热血物语_WIKI.md`
+
+## 忍者神龟（1/1）
+- [x] **忍者神龟II** — Teenage Mutant Ninja Turtles II: The Arcade Game → `忍者神龟/忍者神龟II_WIKI.md`
+
+## 松鼠大作战（1/1）
+- [x] **松鼠大作战** — Chip 'n Dale: Rescue Rangers → `松鼠大作战/松鼠大作战_WIKI.md`
+
+## 重装机兵（1/1）
+- [x] **重装机兵** — Metal Max → `重装机兵/重装机兵_WIKI.md`
+
+## 沙罗曼蛇（1/1）
+- [x] **沙罗曼蛇** — Salamander / Life Force → `沙罗曼蛇/沙罗曼蛇_WIKI.md`
+
+## 赤色要塞（1/1）
+- [x] **赤色要塞** — Jackal / Final Command: Akai Yousai → `赤色要塞/赤色要塞_WIKI.md`
+
+## 勇者斗恶龙（1/1）
+- [x] **勇者斗恶龙III** — Dragon Quest III: The Seeds of Salvation → `勇者斗恶龙/勇者斗恶龙III_WIKI.md`
+
+## 三国志II 霸王的大陆（1/1）
+- [x] **三国志II 霸王的大陆** — Sangokushi II: Haou no Tairiku → `三国志/三国志II 霸王的大陆_WIKI.md`
+
+## 圆桌骑士（1/1）
+- [x] **圆桌骑士** — Knights of the Round → `圆桌骑士/圆桌骑士_WIKI.md`
+
+## 快打旋风（1/1）
+- [x] **快打旋风** — Final Fight → `快打旋风/快打旋风_WIKI.md`
+
+## 名将（1/1）
+- [x] **名将** — Captain Commando → `名将/名将_WIKI.md`
+
+## 街头霸王（1/1）
+- [x] **街头霸王II** — Street Fighter II: The World Warrior → `街头霸王/街头霸王II_WIKI.md`
+
+## 侍魂（1/1）
+- [x] **侍魂** — Samurai Shodown → `侍魂/侍魂_WIKI.md`
+
+## 恐龙快打（1/1）
+- [x] **恐龙快打** — Cadillacs and Dinosaurs → `恐龙快打/恐龙快打_WIKI.md`
+
+## 饿狼传说（1/1）
+- [x] **饿狼传说** — Fatal Fury: King of Fighters → `饿狼传说/饿狼传说_WIKI.md`
+
+## 雷电（1/1）
+- [x] **雷电** — Raiden → `雷电/雷电_WIKI.md`
+
+## 三国战纪（1/1）
+- [x] **三国战纪** — Knights of Valour → `三国战纪/三国战纪_WIKI.md`
+
+## 彩京1945（1/1）
+- [x] **彩京1945** — Strikers 1945 → `彩京1945/彩京1945_WIKI.md`
+
+## 西游记释厄传（1/1）
+- [x] **西游记释厄传** — Oriental Legend → `西游记释厄传/西游记释厄传_WIKI.md`
+
+## 赤影战士（1/1）
+- [x] **赤影战士** — 闇の仕事人 KAGE / Shadow of the Ninja → `赤影战士/赤影战士_WIKI.md`
+
+## 热血硬派（1/1）
+- [x] **热血硬派** — 熱血硬派くにおくん / Renegade → `热血硬派/热血硬派_WIKI.md`
+
+## 脱狱（1/1）
+- [x] **脱狱** — 脱獄 -Prisoners of War- / P.O.W.: Prisoners of War → `脱狱/脱狱_WIKI.md`
+
+## 人间兵器（1/1）
+- [x] **人间兵器** — 人間兵器デッドフォックス / Code Name: Viper → `人间兵器/人间兵器_WIKI.md`
+
+## 三国志 中原的霸者（1/1）
+- [x] **三国志 中原的霸者** — 三国志 中原の覇者 / Sangokushi: Chuugen no Hasha → `三国志/三国志 中原的霸者_WIKI.md`
+
+## 落日骑士（1/1）
+- [x] **落日骑士** — Sunset Riders → `落日骑士/落日骑士_WIKI.md`
+
+## 战斗回路（1/1）
+- [x] **战斗回路** — バトルサーキット / Battle Circuit → `战斗回路/战斗回路_WIKI.md`
+
+## 异形大战铁血战士（1/1）
+- [x] **异形大战铁血战士（1994 年街机游戏）** — Alien vs. Predator / エイリアンVSプレデター → `异形大战铁血战士/异形大战铁血战士_WIKI.md`
+
+## 惩罚者（1/1）
+- [x] **惩罚者（1993 年街机游戏）** — The Punisher / パニッシャー → `惩罚者/惩罚者_WIKI.md`
+
+## 龙与地下城（1/1）
+- [x] **龙与地下城（街机游戏）** — Dungeons & Dragons: Tower of Doom / Shadow over Mystara → `龙与地下城/龙与地下城_WIKI.md`
