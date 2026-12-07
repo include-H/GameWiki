@@ -8,10 +8,15 @@ WikiAtlas 游戏 Wiki 的**内容仓**（暂时回归"Markdown + git 追踪"的�
 - 写作规范来自 **`/root/WikiAltas/skills`**（v2 技能体系）：`wiki-write` · `wiki-skeleton` · `media-game` · `epigraph` · `prose-style` · `fact-check` · `index-fields`。
 - 内容**联网从头重写**；旧稿只用于定位，不作底稿。
 
+## 电影条目
+
+电影条目独立放在 `Movie_Wiki/`，与游戏 IP 目录分开，避免同名作品互相覆盖。命名与写作约定见 `Movie_Wiki/README.md`，电影专项目标与“原著/改编”处理见 `FILM-BRIEF.md`。
+
 ## 目录结构
 
 ```
 <游戏IP>/<单作>_WIKI.md
+Movie_Wiki/<电影名>_WIKI.md
 ```
 
 - 一级目录 = 游戏 IP（取自 GameAtlas 的 series；无 series 的按 IP 归并，见 `index.json`）。
