@@ -1,6 +1,6 @@
 # 哈利·波特与密室（电影）Wiki
 
-> 说明：本文以 2002 年 11 月 15 日英国、美国公映的《哈利·波特与密室》（Harry Potter and the Chamber of Secrets，161 分钟）院线版为主体，依据 Box Office Mojo、Rotten Tomatoes、Metacritic、BBC 与 The Leaky Cauldron 的 Chris Columbus 访谈、2003 年 BAFTA 提名资料及影片制作资料整理。文中包含完整剧情与结局剧透。票房、评分、奖项数据检索于 2026 年 12 月 7 日；Emby 等媒体库把本片标为 2003 年，那是再发行年，首发年按 2002 年计。
+> 说明：本文以 2002 年 11 月 15 日英国、美国公映的《哈利·波特与密室》（Harry Potter and the Chamber of Secrets，161 分钟）院线版为主体，依据 Box Office Mojo、Rotten Tomatoes、Metacritic、BBC 与 The Leaky Cauldron 的 Chris Columbus 访谈、2003 年 BAFTA 提名资料及影片制作资料整理。文中包含完整剧情与结局剧透。票房、评分、奖项数据检索于 2026 年 12 月 7 日；Emby 等媒体库把本片标为 2003 年，那是平台年份，首发年按 2002 年计。
 
 ---
 
