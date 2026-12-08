@@ -41,7 +41,7 @@
 - 美术指导：Stuart Craig 全程；服装：Jany Temime 从第 3 部起。
 - 主要演员：Daniel Radcliffe（Harry）、Rupert Grint（Ron）、Emma Watson（Hermione）全程；Richard Harris 演 Dumbledore 1–2，Michael Gambon 3–8；Alan Rickman（Snape）、Maggie Smith（McGonagall）、Robbie Coltrane（Hagrid）、Tom Felton（Draco）全程；Ralph Fiennes（Voldemort）从第 4 部起；Gary Oldman（Sirius）3–5；David Thewlis（Lupin）3–8；Helena Bonham Carter（Bellatrix）5–8。
 - 系列累计全球票房约 77 亿美元（未通胀调整；口径与截止日以 Box Office Mojo / The Numbers 为准）。这是华纳兄弟最赚钱的系列之一，但不是“史上最高”这种会随排名变化、且需注明口径的说法；不要写没有来源的排名。
-- 奥斯卡：系列共获 **12 项提名、0 项获奖**（以 Oscars.org 逐届核对为准；不要凭记忆写）。分布是：《魔法石》3 项、《阿兹卡班》2 项、《火焰杯》1 项、《混血王子》1 项、《死亡圣器（上）》2 项、《死亡圣器（下）》3 项；《密室》与《凤凰社》无提名。BAFTA 方面系列合计约 28 项提名；《死亡圣器（下）》获最佳特殊视觉效果奖，系列另获 2011 年杰出英国电影贡献奖（以 BAFTA 官方为准）。
+- 奥斯卡：系列共获 **12 项提名、0 项获奖**（以 Oscars.org 逐届核对为准；不要凭记忆写）。分布是：《魔法石》3 项、《阿兹卡班》2 项、《火焰杯》1 项、《混血王子》1 项、《死亡圣器（上）》2 项、《死亡圣器（下）》3 项；《密室》与《凤凰社》无提名。BAFTA 方面系列合计约 28 项提名；《火焰杯》获最佳美术设计奖，《死亡圣器（下）》获最佳特殊视觉效果奖，系列另获 2011 年杰出英国电影贡献奖（以 BAFTA 官方为准）。
 - 衍生边界：`Fantastic Beasts` 系列（2016–2022，已上映三部）是前传/外传，不是这 8 部的续集；舞台剧《Harry Potter and the Cursed Child》（2016）不是小说改编电影；《Return to Hogwarts》（2022）是 reunion 特别节目，不是电影。三者只在系列索引里用一句划界，不写进单片。
 
 ## 3. 每篇的硬要求
