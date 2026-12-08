@@ -21,3 +21,4 @@
 - [007 系列](007/README.md) —— 27 部（25 部 EON 正传 + 2 部外传）已完成；系列总览见 [007_系列索引.md](007/007_系列索引.md)，规范与清单见 [007-SERIES-BRIEF.md](007/007-SERIES-BRIEF.md)。
 - [哈利·波特系列](哈利·波特/README.md) —— 8 部正传（7 本小说，第 7 本拆上下部）已完成；系列总览见 [哈利·波特_系列索引.md](哈利·波特/哈利·波特_系列索引.md)，规范与清单见 [HARRY-POTTER-BRIEF.md](哈利·波特/HARRY-POTTER-BRIEF.md)。
 - [教父三部曲](教父/README.md) —— 3 部正传（1972–1990）已完成；系列总览见 [教父_系列索引.md](教父/教父_系列索引.md)，规范与清单见 [GODFATHER-BRIEF.md](教父/GODFATHER-BRIEF.md)。
+- [中土系列](中土/README.md) —— 指环王 3 部 + 霍比特人 3 部（2001–2014）写作中；系列总览见 [中土_系列索引.md](中土/中土_系列索引.md)，规范与清单见 [MIDDLE-EARTH-BRIEF.md](中土/MIDDLE-EARTH-BRIEF.md)。
