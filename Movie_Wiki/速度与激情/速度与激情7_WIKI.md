@@ -105,13 +105,13 @@ No matter where you are, whether it's a quarter mile away or half way across the
 
 ### 3.2 God's Eye：一台把世界变成监控器的机器
 
-God's Eye 是 Ramsey 编写的监控程序，能接入全球的数字设备，定位任何一个人。它把“找一个人”变成“看一块屏幕”：Mr. Nobody 想要它，Jakande 想要它，Deckard 通过 Jakande 使用它。影片的麦高芬从第 1 部的录像机和第 5 部的保险箱，升级为一台覆盖全球的监视器。
+God's Eye 是 Ramsey 编写的监控程序，能接入全球的数字设备，定位任何一个人。它把“找一个人”变成“看一块屏幕”：Mr. Nobody 想要它，Jakande 想要它，Deckard 通过 Jakande 使用它。影片的麦高芬从第 1 部的 DVD 播放机和第 5 部的保险箱，升级为一台覆盖全球的监视器。
 
 这个设定也决定了影片的行动逻辑。Dom 团队每到一个地方，都会被 God's Eye 提前看到；他们只能靠速度、地形和彼此的默契摆脱追踪。洛杉矶的最终战，本质上是把“被看见”反过来：Ramsey 重新进入系统，夺回“看见”的权力。影片没有深入讨论监控伦理，但 God's Eye 让“家庭”与“国家机器”的关系多了一层阴影：保护家人的工具，也可以用来猎杀家人。
 
 ### 3.3 Deckard Shaw：另一个家庭的复仇
 
-Deckard 的动机很简单：Owen 被 Dom 团队打成重伤，他要让 Dom 的家人付出同样的代价。影片把他写成 Dom 的镜像：两人都把一个弟弟/妹妹式的家人放在中心，都用“家人”来为暴力辩护。不同之处在于，Dom 的暴力有边界，Deckard 没有；他从医院一路杀到洛杉矶，把复仇变成一场没有终点的追杀。
+Deckard 的动机很简单：Owen 被 Dom 团队打成重伤，他要让 Dom 的家人付出同样的代价。影片把他写成 Dom 的镜像：两人都把一个弟弟或妹妹般的家人放在中心，都用“家人”来为暴力辩护。不同之处在于，Dom 的暴力有边界，Deckard 没有；他从医院一路杀到洛杉矶，把复仇变成一场没有终点的追杀。
 
 Hobbs 在医院里介绍过他的来历：前英国黑色行动特工，知道得太多，被自己人视为威胁；二十名特工没能杀死他，他从此成为“幽灵”。这个背景让他不只是一个打手，也让他和 Dom 一样，是被体制抛弃、靠家人确认自己身份的人。影片最后没有让 Dom 杀他，而是让 Hobbs 把他关进秘密监狱；复仇的循环被暂时按下，但并没有消失。
 
@@ -127,7 +127,7 @@ Hobbs 在医院里介绍过他的来历：前英国黑色行动特工，知道�
 
 ### 4.1 伦敦、东京、洛杉矶：一场葬礼把家拆开
 
-影片的第一个镜头是伦敦的天际线。镜头从窗外拉回病房，Deckard Shaw 坐在弟弟 Owen 的床边，语气平静地回忆两人的童年：Owen 惹祸，他替弟弟挨父亲的皮带。他把一枚十字架和一把冲锋枪放在 Owen 手里，对昏迷的弟弟说，自己会替他算清最后一笔账。直到他起身离开，镜头才跟着他穿过走廊，露出被洗劫过的病房区、倒下的警察和惊恐的医生；他在电梯口把一颗手雷塞给一名苏醒的警员，走出大门，身后爆炸，随后驾车离开。这个开场用一个长镜头把“复仇者已经来过”的信息延后揭示，也让 Deckard 的暴力第一次出场就带有冷酷的仪式感。
+影片的第一个镜头是伦敦的天际线。镜头从窗外拉回病房，Deckard Shaw 坐在弟弟 Owen 的床边，语气平静地回忆两人的童年：Owen 惹祸，他替弟弟挨父亲的皮带。他把一把冲锋枪放在 Owen 手里，对昏迷的弟弟说，自己会替他算清最后一笔账。直到他起身离开，镜头才跟着他穿过走廊，露出被洗劫过的病房区、倒下的警察和惊恐的医生；他在电梯口把一颗手雷塞给一名苏醒的警员，走出大门，身后爆炸，随后驾车离开。这个开场用一个长镜头把“复仇者已经来过”的信息延后揭示，也让 Deckard 的暴力第一次出场就带有冷酷的仪式感。
 
 洛杉矶郊外的沙漠里，Dom 带 Letty 来到 Race Wars。Letty 在比赛中赢了，却在终点后突然下车，走到自己的墓碑前。她告诉 Dom，自己记不起过去十五年，也记不起他们之间的感情；她需要离开，去找回自己。Dom 想用锤子砸掉墓碑，被她拦住。另一条线上，Brian 开着 minivan 送儿子 Jack 上学，面对超市、学校和家长会；Mia 告诉 Dom 自己又怀孕了，但还没告诉 Brian。
 
@@ -145,7 +145,7 @@ Mr. Nobody 把 Dom 带到 El Segundo 的据点，用啤酒和一台监控屏跟�
 
 ### 4.3 阿布扎比：玻璃塔之间的 Lykan
 
-Ramsey 的朋友 Safar 在阿布扎比接应。God's Eye 被一位王子买走，藏在 Etihad Towers 顶层的一辆 Lykan HyperSport 里。团队混进王子的派对；Letty 在走廊里与王子的保镖 Kara 打斗，Tej 和 Ramsey 负责破解电梯与安保；Dom 和 Brian 进入顶层车库，找到 Lykan，取出藏在车里的芯片。Deckard 突然出现，三人交火。Dom 和 Brian 钻进 Lykan，从塔楼的玻璃幕墙冲出去，越过两座塔楼之间的空隙，落进另一座塔的楼层；刹车失灵，他们再次加速，穿过第三座塔的玻璃，最后在车坠楼前跳车。芯片到手，但 Deckard 也知道了他们的下一步。
+Ramsey 的朋友 Safar 在阿布扎比接应。God's Eye 被一位王子买走，藏在 Etihad Towers 顶层的一辆 Lykan HyperSport 里。团队混进王子的派对；Letty 在走廊里与王子的保镖 Kara 打斗，Tej 和 Ramsey 负责破解电梯与安保；Dom 和 Brian 进入顶层车库，找到 Lykan，取出藏在车里的芯片。Deckard 突然出现，三人交火。Dom 和 Brian 钻进 Lykan，从塔楼的玻璃幕墙冲出去，越过两座塔楼之间的空隙，落进另一座塔的楼层；刹车失灵，他们再次加速，穿过第三座塔的玻璃，最后在车坠楼前跳车。芯片到手，但 Deckard 也盯上了他们。
 
 ### 4.4 工厂与洛杉矶：God's Eye 反噬
 
@@ -197,7 +197,7 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 
 ### 5.6 与源作品的差异/原创性
 
-① 源作品身份：本片是系列第 7 部，原创剧本，Chris Morgan 编剧，直接承接第 6 部片尾的 Han 之死，并与第 3 部《东京漂移》的时间线扣合；它没有小说、漫画或游戏原著，所谓“源作品”只是前作建立的角色与世界观。Paul Walker 在拍摄期间去世，使剧本与结局在制作中途被改写。
+① 源作品身份：本片是系列第 7 部，原创剧本，Chris Morgan 编剧，直接承接第 6 部片尾的 Han 之死，并与第 3 部《东京漂移》的时间线扣合；它没有小说、漫画或游戏原著，所谓“源作品”只是前作建立的角色与世界观。Paul Walker 在制作中途因片外车祸去世，使剧本与结局被改写。
 
 ② 保留了什么：Dom 与 Brian 的兄弟关系、Letty/Mia 的家庭线、Roman/Tej/Hobbs 的团队配置、街头赛车（开场的 Race Wars、东京与 Sean 的赛车）、Deckard 为 Owen 复仇的动机、Han 的葬礼，以及洛杉矶作为“家”的终点。这些都是前作累积下来的资产，影片没有把它们换成另一套设定。
 
@@ -229,7 +229,7 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 - Mr. Nobody —— Kurt Russell：美国秘密行动部门负责人；他用 God's Eye 与 Dom 做交易，提供情报与装备，代表“体制内”的灰色盟友。
 - Sean Boswell —— Lucas Black：东京漂移车手，Han 的朋友；Dom 到东京接 Han 回家时与他赛车，赛后 Sean 把 Han 的遗物交给 Dom。
 - Elena Neves —— Elsa Pataky：DSS 探员，Hobbs 的搭档；在 DSS 办公室袭击中协助 Hobbs。
-- Owen Shaw —— Luke Evans：第 6 部反派，Deckard 的弟弟；本片中以昏迷状态出现，是复仇的起点。
+- Owen Shaw —— Luke Evans：Deckard 的弟弟，在本片中以昏迷状态出现，是复仇的起点。
 - Kara —— Ronda Rousey：阿布扎比王子的保镖；与 Letty 打斗，阻挡团队夺取 Lykan。
 
 ### 6.3 主要创作团队
@@ -237,7 +237,7 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 - 导演：James Wan；此前以《电锯惊魂》《招魂》等恐怖片闻名，本片是他首次执导系列级动作大片。他把恐怖片的长时间凝视、封闭空间与突然暴力带进医院开场，也用宽银幕与实拍特技处理追车。
 - 编剧：Chris Morgan；这是他连续第 5 部《速度与激情》剧本（第 3–7 部）。Walker 去世后，他重写了第三幕与结尾。
 - 制片：Neal H. Moritz、Vin Diesel、Michael Fottrell；Universal Pictures 发行；Original Film、One Race Films、Media Rights Capital、China Film Co. 等参与制作。
-- 音乐：Brian Tyler；摄影：Stephen F. Windon；视觉特效：Weta Digital 等十余家供应商，Weta 负责 Walker 的剩余镜头；Weta 共完成约 350 个与 Walker 有关的镜头，其中约 260 个由 Caleb、Cody 或演员 John Brotherton 出演后再做数字头部替换，约 90 个用旧素材重打光与合成；特技协调：Spiro Razatos 等；车辆协调：Dennis McCarthy。
+- 音乐：Brian Tyler；摄影：Stephen F. Windon；视觉特效：Weta Digital 等十余家供应商，Weta 负责 Walker 的剩余镜头；Weta 共完成约 350 个镜头，其中大多数与 Walker 有关，约 260 个由 Caleb、Cody 或演员 John Brotherton 出演后再做数字头部替换，约 90 个用旧素材重打光与合成；特技协调：Spiro Razatos 等；车辆协调：Dennis McCarthy。
 - 片尾曲《See You Again》：Wiz Khalifa feat. Charlie Puth；由 Charlie Puth、DJ Frank E、Andrew Cedar 等创作，作为 Paul Walker 的致敬曲委托制作。
 
 ### 6.4 核心关系简述
@@ -248,11 +248,11 @@ Dom 与 Brian 是系列的核心兄弟关系。本片把“并肩”变成“分
 
 ## 7. 评价与历史定位
 
-影片在商业上是一次跃迁。2015 年 4 月 3 日北美公映，首周末 1.4719 亿美元，刷新 4 月开画纪录与环球影业开画纪录；全球首周末约 3.922 亿美元。最终北美 3.530 亿美元、海外 11.623 亿美元、全球 15.153 亿美元（BOM，含 2020 年重映；原版 15.150 亿）。中国内地 3.909 亿美元，是最大的海外市场。它是系列首部全球破 10 亿美元的影片，也是当时最快破 10 亿美元的电影（17 天）；2015 年全球票房第三、海外第一。
+影片在商业上是一次跃迁。2015 年 4 月 3 日北美公映，首周末 1.4719 亿美元，刷新 4 月开画纪录；全球首周末约 3.922 亿美元。最终北美 3.530 亿美元、海外 11.623 亿美元、全球 15.153 亿美元（BOM，含 2020 年重映；原版 15.150 亿）。中国内地 3.909 亿美元，是最大的海外市场。它是系列首部全球破 10 亿美元的影片，也是当时最快破 10 亿美元的电影（17 天）；2015 年全球票房第三、海外第一。
 
-口碑方面，RT 81%（280 篇评论），MC 67（50 篇），CinemaScore A。正面评价集中在两点：动作场面的实拍质感与 Paul Walker 告别的情感重量；RT 的 Critics Consensus 认为影片在“过火的刺激”之外增加了“意外的情感分量”。负面评价则指向剧情：反派过多、God's Eye 的设定像便利道具、第三幕的信息量压过人物。San Francisco Chronicle 的 Mick LaSalle 给 25/100，称洛杉矶的爆炸与追车“变成一团沉闷的混乱”；The Playlist 给 58/100，认为影片对粉丝足够慷慨，对普通观众却不够友好。
+口碑方面，RT 81%（280 篇评论），MC 67（50 篇），CinemaScore A。正面评价集中在两点：动作场面的实拍质感与 Paul Walker 告别的情感重量；RT 的“影评人共识”认为影片在“过火的刺激”之外增加了“意外的情感分量”。负面评价则指向剧情：反派过多、God's Eye 的设定像便利道具、第三幕的信息量压过人物。San Francisco Chronicle 的 Mick LaSalle 给 25/100，称洛杉矶的爆炸与追车“变成一团沉闷的混乱”；The Playlist 给 58/100，认为影片对粉丝足够慷慨，对普通观众却不够友好。
 
-颁奖季的注意力主要在歌曲。第 88 届奥斯卡金像奖没有给本片任何提名，《See You Again》也没有进入最佳原创歌曲的提名名单；它获得了第 73 届金球奖最佳原创歌曲提名，以及第 58 届格莱美三项提名（年度歌曲、最佳流行组合/团体表演、最佳影视媒体歌曲），但三项都没有获奖。
+颁奖季的注意力主要在歌曲。本片未获第 88 届奥斯卡金像奖任何提名，《See You Again》也没有进入最佳原创歌曲的提名名单；它获得了第 73 届金球奖最佳原创歌曲提名，以及第 58 届格莱美三项提名，但三项都没有获奖。
 
 从系列内部看，本片是商业与情感的双重顶点：它是系列最卖座的一部，也是 Paul Walker 的最后一部；后续作品不得不在没有 Brian 的情况下继续，家庭主题也从“兄弟并肩”变成“不断召回旧人”。从创作者看，这是 James Wan 从恐怖片转向大型动作片的转折点，他随后继续执导更大规模的商业片；Chris Morgan 在本片完成了第 5 个系列剧本，也第一次把“告别”写进类型片的结尾。从行业看，它证明了原创真人系列也能在全球突破 10 亿美元，并把中国市场的重要性推到前台；同时，Weta 对 Walker 的数字完成成为 2010 年代“后期数字替身”的典型案例，围绕技术、伦理与表演真实性的讨论一直持续到影片上映之后。
 
@@ -286,3 +286,5 @@ Dom 与 Brian 是系列的核心兄弟关系。本片把“并肩”变成“分
 16. [Weekend Report: ‘Furious 7’ Opens to $392 Million Worldwide](https://www.boxofficemojo.com/article/ed830407684/) — Box Office Mojo，2015-04-05；检索日期 2026-12-07。
 17. [‘Furious 7’ Crosses $1 Billion at Worldwide Box Office](https://variety.com/2015/film/news/furious-7-crosses-1-billion-at-worldwide-box-office-1201474924/) — Variety，2015-04-17；检索日期 2026-12-07。
 18. [Furious 7’s Original Ending Before Paul Walker’s Death Finally Revealed 10 Years Later](https://screenrant.com/furious-7-original-ending-before-paul-walker-death-details/) — ScreenRant，2025-11-25；检索日期 2026-12-07。
+19. [EXCLUSIVE: James Wan Switches Lanes from Horror to Action](https://frontrowfeatures.com/features-category-of-interviews-and-spotlights/film-features/exclusive-james-wan-switches-lanes-from-horror-to-action-11356.html) — Front Row Features，2015-03-31；检索日期 2026-12-07。
+20. [Furious 7 (Comparison: Theatrical Version - Extended Cut)](https://www.movie-censorship.com/report.php?ID=352395) — Movie-Censorship.com；检索日期 2026-12-07。
