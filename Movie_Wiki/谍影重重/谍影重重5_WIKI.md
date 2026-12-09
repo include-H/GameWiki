@@ -296,3 +296,5 @@ Paul Greengrass 担任导演、联合编剧与制片。他在 2004 年《谍影�
 12. [Bourne Again: “Jason Bourne” and the Politics of Self-Knowledge — Los Angeles Review of Books](https://lareviewofbooks.org/article/bourne-again-jason-bourne-and-the-politics-of-self-knowledge)，检索于 2026-12-07。
 13. [Jason Bourne (2016) — IMDb](https://www.imdb.com/title/tt4196776/)，检索于 2026-12-07。
 14. [神鬼認證：傑森包恩 — 維基百科](https://zh.wikipedia.org/wiki/%E7%A5%9E%E9%AC%BC%E8%AA%8D%E8%AD%89%EF%BC%9A%E5%82%91%E6%A3%AE%E5%8C%85%E6%81%A9)，检索于 2026-12-07。
+15. [Box Office: Matt’s Back With $60M Jason Bourne Debut — Rotten Tomatoes](https://editorial.rottentomatoes.com/article/box-office-jason-bourne-guns-down-60m-debut)，检索于 2026-12-07。
+16. [The Bourne Ultimatum — Box Office Mojo](https://www.boxofficemojo.com/title/tt0440963/)，检索于 2026-12-07。
