@@ -55,13 +55,13 @@ How will I find you?
 - 美国公映：2016 年 7 月 29 日
 - 中国大陆公映：2016 年 8 月 23 日
 - 关联作品：前作《谍影重重3》（2007）；系列第 5 部
-- 主要奖项：第 89 届奥斯卡：无提名
+- 主要奖项：第 89 届奥斯卡无提名
 
 ### 2.2 版本关系
 
 - 本片是系列第 5 部，直接承接《谍影重重3》的结尾，故事发生在该片十余年之后。
 - 与《谍影重重4》的关系：那部是同一世界观下的平行故事，主角为 Aaron Cross，本片不承接其剧情，两部可以并列观看。
-- 本片以 2016 年院线版（123 分钟）为主体；公开资料未见官方加长版或导演剪辑版。
+- 本片以 2016 年院线版（123 分钟）为主体；截至检索日，公开资料未见官方加长版或导演剪辑版。
 - 本片与 1988 年 Richard Chamberlain 主演的电视迷你剧、2019 年剧集《Treadstone》没有直接剧情承接关系。
 
 ### 2.3 核心卖点
@@ -299,3 +299,4 @@ Paul Greengrass 担任导演、联合编剧与制片。他在 2004 年《谍影�
 15. [Box Office: Matt’s Back With $60M Jason Bourne Debut — Rotten Tomatoes](https://editorial.rottentomatoes.com/article/box-office-jason-bourne-guns-down-60m-debut)，检索于 2026-12-07。
 16. [The Bourne Ultimatum — Box Office Mojo](https://www.boxofficemojo.com/title/tt0440963/)，检索于 2026-12-07。
 17. [Matt Damon’s Jason Bourne Return Officially Gets Update From Director — Collider](https://collider.com/jason-bourne-matt-damon-return-paul-greengrass-update)，检索于 2026-12-07。
+18. [Matt Damon joins Alicia Vikander and Julia Stiles at Jason Bourne premiere — Evening Standard](https://www.standard.co.uk/showbiz/celebrity-news/matt-damon-joins-leading-ladies-alicia-vikander-and-julia-stiles-at-jason-bourne-premiere-a3293351.html)，检索于 2026-12-07。
