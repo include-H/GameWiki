@@ -59,7 +59,7 @@ That is the job. We are morally indefensible, and absolutely necessary.
 
 ### 2.2 版本关系
 
-本片是系列第四部，排在《谍影重重3》（2007）之后、《谍影重重5》（2016）之前。它与第三部的时间线重叠：Bourne 在纽约的行动、Landy 的曝光与 Vosen 的参议院证词，都发生在 Cross 逃亡的同一段时间里。影片因此常被称作“平行故事”或“side-quel”，不是重启，不是把 Damon 换角的翻拍，也不是以喜剧为主的外传；第五部让 Damon 与 Paul Greengrass 回归，时间在第三部之后。
+本片是系列第四部，排在《谍影重重3》（2007）之后、《谍影重重5》（2016）之前。它与第三部的时间线重叠：Bourne 在纽约的行动、Landy 的曝光与 Vosen 的参议院证词，都发生在 Cross 逃亡的同一段时间里。影片因此常被称作“平行故事”或“side-quel”，不是重启，不是换角，也不是以喜剧为主的外传；第五部让 Damon 与 Paul Greengrass 回归，时间在第三部之后。
 
 院线版为 135 分钟，另有 IMAX DMR 放映格式；2012 年 12 月 11 日发行家庭视频，未见公开的导演剪辑版或加长版。影片与 1988 年 Richard Chamberlain 主演的电视迷你剧、2019 年剧集《Treadstone》没有直接关系；与 Van Lustbader 小说的边界见 5.5。
 
@@ -196,7 +196,7 @@ Norton 的 Byer 是低音量的反派。他凌晨在暴雨里跑步，开会时�
 
 **① 源作品身份。** 影片使用的是 Robert Ludlum 在 1980 年《The Bourne Identity》、1986 年《The Bourne Supremacy》、1990 年《The Bourne Ultimatum》里建立的 Bourne 世界观与角色。影片的时间线与前三部重叠，尤其是《谍影重重3》的后段。前三部电影对这三本小说做了大幅改写；第四部没有对应的 Ludlum 小说，Tony Gilroy 与 Dan Gilroy 写的是一个原创剧本：Aaron Cross、Outcome 计划、Marta Shearing、NRAG、LARX 都是电影新造的。片名《The Bourne Legacy》与 Eric Van Lustbader 在 Ludlum 去世后续写的 2004 年同名小说相同，但两者没有剧情关系；Van Lustbader 那本小说仍然以 Jason Bourne 为主角，电影则没有让 Bourne 以角色身份出场。Gilroy 明确说过，电影不会使用那本小说的故事。
 
-**② 保留了什么。** 影片保留了系列的核心装置：CIA/国防部的黑色计划、被训练成资产的特工、跨国逃亡、监控与暗杀、以及“国家理由”对个人的碾压。Bourne 事件不是前史，而是现在进行时：Landy、Vosen、Hirsch、Kramer 这些前三部的人物与 Byer 这样的新机构人物共同出现，Simon Ross 的死、纽约的追捕、参议院的听证会构成背景音。系列的动作语法也被保留了一部分：近身格斗、实景追逐、对身体疼痛的强调，以及 Moby 的《Extreme Ways》。影片甚至用 Cross 在冰河里的裸身镜头，直接呼应第一部 Bourne 漂浮在地中海的开场。
+**② 保留了什么。** 影片保留了系列的核心装置：CIA/国防部的黑色计划、被训练成资产的特工、跨国逃亡、监控与暗杀、以及“国家理由”对个人的碾压。Bourne 事件不是前史，而是现在进行时：Landy、Vosen、Hirsch、Kramer 这些来自前三部的人物与 Byer 这样的新机构人物共同出现，Simon Ross 的死、纽约的追捕、参议院的听证会构成背景音。系列的动作语法也被保留了一部分：近身格斗、实景追逐、对身体疼痛的强调，以及 Moby 的《Extreme Ways》。影片甚至用 Cross 在冰河里的裸身镜头，直接呼应第一部 Bourne 漂浮在地中海的开场。
 
 **③ 改了什么/新增了什么。** 最大的改动是主角与驱动力。Bourne 的引擎是失忆与身份追问，Cross 的引擎是药物依赖与认知退化；Bourne 想知道自己是谁，Cross 想保住自己现在是谁。影片新增了 Outcome 的六名特工、绿药/蓝药的日常用药制度、抽血与追踪器、活病毒“viraling off”、Sterisyn-Morlanta 与 SteriPacific 的供应链、NRAG 的会议室政治、LARX 的 beta-2 超级士兵，以及马尼拉这个第三幕舞台。叙事重心也从“一个人的复仇/洗清”变成“两个人从系统里消失”；结尾没有真相大白，只有“No More”。
 
