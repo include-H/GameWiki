@@ -60,7 +60,7 @@ No matter where you are, whether it's a quarter mile away or half way across the
 
 本片是系列第 7 部，前接《速度与激情6》（2013），后接《速度与激情8》（2017）；两部兄弟片与 2019 年外传《速度与激情：特别行动》均不在本篇展开。故事时间线上，第 3 部《东京漂移》发生在第 6 部之后、本片之前，第 6 部片尾彩蛋揭示的 Han 之死正是本片开场葬礼的直接前因。
 
-院线版 137 分钟（BOM 记 2 小时 17 分）。2015 年 9 月 15 日发行的 Blu-ray 收录 140 分钟加长版，比院线版长约 2 分半，主要增加 Deckard 在医院对 Owen 讲述童年往事的段落、Letty 与 Kara 更长的打斗，以及仓库枪战的若干镜头；情节走向与结局不变。Emby 的 140 分钟对应这一加长版，不是另一部影片，也不存在公开的导演剪辑版。
+院线版 137 分钟（BOM 记 2 小时 17 分）。2015 年 9 月 15 日发行的 Blu-ray 收录 140 分钟加长版，比院线版长约 2 分半，主要增加 Deckard 在医院对 Owen 讲述童年往事的段落、Letty 与 Kara 更长的打斗，以及仓库枪战的若干镜头；情节走向与结局不变。Emby 的 140 分钟对应这一加长版，不是另一部影片。
 
 ### 2.3 核心卖点
 
@@ -113,9 +113,9 @@ God's Eye 是 Ramsey 编写的监控程序，能接入全球的数字设备，�
 
 Deckard 的动机很简单：Owen 被 Dom 团队打成重伤，他要让 Dom 的家人付出同样的代价。影片把他写成 Dom 的镜像：两人都把一个弟弟/妹妹式的家人放在中心，都用“家人”来为暴力辩护。不同之处在于，Dom 的暴力有边界，Deckard 没有；他从医院一路杀到洛杉矶，把复仇变成一场没有终点的追杀。
 
-Hobbs 在医院里介绍过他的来历：前英国黑色行动特工，知道得太多，被自己人视为威胁；二十名特工没能杀死他，他从此成为“幽灵”。这个背景让他不只是一个打手，也让他和 Dom 一样，是被体制抛弃、靠家人确认自己身份的人。影片最后没有让 Dom 杀他，而是让 Hobbs 把他关进 black site；复仇的循环被暂时按下，但并没有消失。
+Hobbs 在医院里介绍过他的来历：前英国黑色行动特工，知道得太多，被自己人视为威胁；二十名特工没能杀死他，他从此成为“幽灵”。这个背景让他不只是一个打手，也让他和 Dom 一样，是被体制抛弃、靠家人确认自己身份的人。影片最后没有让 Dom 杀他，而是让 Hobbs 把他关进秘密监狱；复仇的循环被暂时按下，但并没有消失。
 
-### 3.4 四座城市，四种速度
+### 3.4 四片地域，四种速度
 
 影片的空间按动作类型划分。洛杉矶是“家”与“街头”：Race Wars 在沙漠里，最后的大战在市中心的高架与停车场。东京是“记忆”：霓虹、雨夜、漂移，Han 的车祸和 Sean 的赛车把第 3 部接回主线。高加索山脉是“垂直”：汽车从运输机里落下，山路、悬崖、巴士，动作的方向是向下坠落。阿布扎比是“玻璃与高度”：Etihad Towers 的顶层派对、Lykan、三座塔之间的跳跃，动作的方向是水平飞越。
 
@@ -203,7 +203,7 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 
 ③ 改了什么、新增了什么：God's Eye、Ramsey、Mr. Nobody、Jakande、Kiet 与 Kara 是本片新增的；高加索空投、阿布扎比塔跳、洛杉矶无人机战是把系列从“劫案”推向“间谍大片”的新场面；Deckard 从第 6 部的片尾彩蛋人物升格为主线反派；Brian 的退场与片尾告别是全新的第三幕。原结局原定在 Neptune's Net 庆祝、销毁 God's Eye、接受国会嘉奖，并让团队用飞刀扎地图决定下一站；Walker 去世后，这一版被放弃。
 
-④ 为什么改：Wan 在采访中说，原结局是为第 8 部铺路，事故之后“这一切都变得不再重要”，环球也没有坚持原方案；Morgan 说他重新写了结尾，从未考虑让 Brian 死掉，因为他想给 Brian 一个“graceful exit”，让他在这个宇宙里继续活着；Wan 还说他希望故事从洛杉矶开始、在洛杉矶结束，让告别“organic”地长在电影里。这些说法都来自主创的公开采访，影片的调整因此不是市场测试的产物，而是一次由演员去世迫使的叙事重写。
+④ 为什么改：Wan 在采访中说，原结局是为后续作品铺路，事故之后“这一切都变得不再重要”，环球也没有坚持原方案；Morgan 说他重新写了结尾，从未考虑让 Brian 死掉，因为他想给 Brian 一个“graceful exit”，让他在这个宇宙里继续活着；Wan 还说他希望故事从洛杉矶开始、在洛杉矶结束，让告别“organic”地长在电影里。这些说法都来自主创的公开采访，影片的调整因此不是市场测试的产物，而是一次由演员去世迫使的叙事重写。
 
 ---
 
@@ -217,7 +217,7 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 - Mia Toretto —— Jordana Brewster：Dom 的妹妹、Brian 的妻子；她怀着第二个孩子，是 Brian 退场的直接原因。
 - Roman Pearce —— Tyrese Gibson：团队的喜剧担当，胆小但可靠；负责在紧张场面里拆解气氛。
 - Tej Parker —— Ludacris：技术专家，负责追踪、破解与后勤；与 Roman 组成固定的斗嘴搭档。
-- Han Lue —— Sung Kang：团队成员，在东京被 Deckard 杀死；他的葬礼是影片的起点，他的十字架与 Gisele 的照片把前作情感带进本片。
+- Han Lue —— Sung Kang：团队成员，在东京被 Deckard 杀死；他的葬礼是影片的起点，他留下的十字架与 Gisele 的照片把前作情感带进本片。
 - Luke Hobbs —— Dwayne Johnson：DSS 探员，先被 Deckard 打成重伤，后带伤重返战场；他用救护车撞下无人机，并开枪引爆 Jakande 直升机下的手雷。
 - Ramsey —— Nathalie Emmanuel：God's Eye 的创造者，被 Jakande 绑架；获救后加入团队，负责夺回程序的控制权。
 
@@ -226,8 +226,8 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 - Deckard Shaw —— Jason Statham：Owen 的哥哥，前英国黑色行动特工；他为弟弟复仇，杀死 Han、炸毁 Dom 的家，是 Dom 的镜像对手。
 - Mose Jakande —— Djimon Hounsou：尼日利亚裔雇佣兵头目，率领私人军事公司；他想要 God's Eye，与 Deckard 短暂结盟。
 - Kiet —— Tony Jaa：Jakande 的打手，擅长近身格斗；在高加索与洛杉矶两次与 Brian 交手。
-- Mr. Nobody —— Kurt Russell：美国 covert ops 负责人；他用 God's Eye 与 Dom 做交易，提供情报与装备，代表“体制内”的灰色盟友。
-- Sean Boswell —— Lucas Black：东京漂移车手，Han 的朋友；Dom 到东京接 Han 回家时与他赛车，并把 Han 的遗物交给 Dom。
+- Mr. Nobody —— Kurt Russell：美国秘密行动部门负责人；他用 God's Eye 与 Dom 做交易，提供情报与装备，代表“体制内”的灰色盟友。
+- Sean Boswell —— Lucas Black：东京漂移车手，Han 的朋友；Dom 到东京接 Han 回家时与他赛车，赛后 Sean 把 Han 的遗物交给 Dom。
 - Elena Neves —— Elsa Pataky：DSS 探员，Hobbs 的搭档；在 DSS 办公室袭击中协助 Hobbs。
 - Owen Shaw —— Luke Evans：第 6 部反派，Deckard 的弟弟；本片中以昏迷状态出现，是复仇的起点。
 - Kara —— Ronda Rousey：阿布扎比王子的保镖；与 Letty 打斗，阻挡团队夺取 Lykan。
@@ -237,7 +237,7 @@ Jason Statham 的 Deckard 用“少动”制造压迫感：他很少大喊，走
 - 导演：James Wan；此前以《电锯惊魂》《招魂》等恐怖片闻名，本片是他首次执导系列级动作大片。他把恐怖片的长时间凝视、封闭空间与突然暴力带进医院开场，也用宽银幕与实拍特技处理追车。
 - 编剧：Chris Morgan；这是他连续第 5 部《速度与激情》剧本（第 3–7 部）。Walker 去世后，他重写了第三幕与结尾。
 - 制片：Neal H. Moritz、Vin Diesel、Michael Fottrell；Universal Pictures 发行；Original Film、One Race Films、Media Rights Capital、China Film Co. 等参与制作。
-- 音乐：Brian Tyler；摄影：Stephen F. Windon；视觉特效：Weta Digital 等十余家供应商，Weta 负责 Walker 的剩余镜头；特技协调：Spiro Razatos 等；车辆协调：Dennis McCarthy。
+- 音乐：Brian Tyler；摄影：Stephen F. Windon；视觉特效：Weta Digital 等十余家供应商，Weta 负责 Walker 的剩余镜头；Weta 共完成约 350 个与 Walker 有关的镜头，其中约 260 个由 Caleb、Cody 或演员 John Brotherton 出演后再做数字头部替换，约 90 个用旧素材重打光与合成；特技协调：Spiro Razatos 等；车辆协调：Dennis McCarthy。
 - 片尾曲《See You Again》：Wiz Khalifa feat. Charlie Puth；由 Charlie Puth、DJ Frank E、Andrew Cedar 等创作，作为 Paul Walker 的致敬曲委托制作。
 
 ### 6.4 核心关系简述
@@ -254,7 +254,7 @@ Dom 与 Brian 是系列的核心兄弟关系。本片把“并肩”变成“分
 
 颁奖季的注意力主要在歌曲。第 88 届奥斯卡金像奖没有给本片任何提名，《See You Again》也没有进入最佳原创歌曲的提名名单；它获得了第 73 届金球奖最佳原创歌曲提名，以及第 58 届格莱美三项提名（年度歌曲、最佳流行组合/团体表演、最佳影视媒体歌曲），但三项都没有获奖。
 
-从系列内部看，本片是商业与情感的双重顶点：它是系列最卖座的一部，也是 Paul Walker 的最后一部；第 8 部之后，系列不得不在没有 Brian 的情况下继续，家庭主题也从“兄弟并肩”变成“不断召回旧人”。从创作者看，这是 James Wan 从恐怖片转向大型动作片的转折点，他随后进入《海王》等更大规模的制作；Chris Morgan 在本片完成了第 5 个系列剧本，也第一次把“告别”写进类型片的结尾。从行业看，它证明了原创真人系列也能在全球突破 10 亿美元，并把中国市场的重要性推到前台；同时，Weta 对 Walker 的数字完成成为 2010 年代“后期数字替身”的典型案例，围绕技术、伦理与表演真实性的讨论一直持续到影片上映之后。
+从系列内部看，本片是商业与情感的双重顶点：它是系列最卖座的一部，也是 Paul Walker 的最后一部；后续作品不得不在没有 Brian 的情况下继续，家庭主题也从“兄弟并肩”变成“不断召回旧人”。从创作者看，这是 James Wan 从恐怖片转向大型动作片的转折点，他随后继续执导更大规模的商业片；Chris Morgan 在本片完成了第 5 个系列剧本，也第一次把“告别”写进类型片的结尾。从行业看，它证明了原创真人系列也能在全球突破 10 亿美元，并把中国市场的重要性推到前台；同时，Weta 对 Walker 的数字完成成为 2010 年代“后期数字替身”的典型案例，围绕技术、伦理与表演真实性的讨论一直持续到影片上映之后。
 
 争议也很具体：影片的动作规模比前作更大，但叙事逻辑更松；Deckard 与 Jakande 两个反派互相抢戏，God's Eye 的追踪能力时强时弱；结尾的情感强度在很大程度上依赖观众对 Walker 的银幕记忆，而不是剧本本身的铺垫。这些批评没有妨碍它成为一次成功的公共告别，但让它在系列内部的位置变得特殊：它既是最卖座的一部，也是最难被单独评价的一部——评价它，很难不评价 Walker 的离开。
 
@@ -262,7 +262,7 @@ Dom 与 Brian 是系列的核心兄弟关系。本片把“并肩”变成“分
 
 ## 8. 一句话总结
 
-《速度与激情7》用一场跨越四座城市的复仇，把系列的车与家庭推到极致，又在最后一条岔路上让 Brian 开向家庭、Dom 继续上路——它既是系列票房的顶点，也是 Paul Walker 的银幕告别。
+《速度与激情7》用一场跨越四片地域的复仇，把系列的车与家庭推到极致，又在最后一条岔路上让 Brian 开向家庭、Dom 继续上路——它既是系列票房的顶点，也是 Paul Walker 的银幕告别。
 
 ---
 
@@ -282,3 +282,7 @@ Dom 与 Brian 是系列的核心兄弟关系。本片把“并肩”变成“分
 12. [A Q&A with Dennis McCarthy, the man behind Furious 7’s insane cast of cars](https://www.theverge.com/2015/3/24/8282803/furious-7-car-coordinator-interview) — The Verge，2015-03-24；检索日期 2026-12-07。
 13. [Oscars: ‘Furious 7’ Song “See You Again” Misses Out on Nomination](https://www.hollywoodreporter.com/movies/movie-news/oscars-furious-7-song-see-855939/) — The Hollywood Reporter，2016-01-14；检索日期 2026-12-07。
 14. [From Universal Pictures Home Entertainment: Furious 7 Extended Edition](https://www.prnewswire.com/news-releases/from-universal-pictures-home-entertainment-furious-7-extended-edition-300103090.html) — PR Newswire，2015-06-23；检索日期 2026-12-07。
+15. [Oscars.org 站内检索“Furious 7”](https://www.oscars.org/search?search_api_fulltext=Furious%207) — 检索结果为空，未见本片条目；检索日期 2026-12-07。
+16. [Weekend Report: ‘Furious 7’ Opens to $392 Million Worldwide](https://www.boxofficemojo.com/article/ed830407684/) — Box Office Mojo，2015-04-05；检索日期 2026-12-07。
+17. [‘Furious 7’ Crosses $1 Billion at Worldwide Box Office](https://variety.com/2015/film/news/furious-7-crosses-1-billion-at-worldwide-box-office-1201474924/) — Variety，2015-04-17；检索日期 2026-12-07。
+18. [Furious 7’s Original Ending Before Paul Walker’s Death Finally Revealed 10 Years Later](https://screenrant.com/furious-7-original-ending-before-paul-walker-death-details/) — ScreenRant，2025-11-25；检索日期 2026-12-07。
