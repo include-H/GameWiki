@@ -16,13 +16,13 @@
 
 | # | 片名 | 首发年 | 导演 | 主演 | 汉字数 | 状态 |
 |---:|---|---:|---|---|---|---:|---|
-| 1 | 谍影重重 | 2002 | Doug Liman | Matt Damon | 8,216 | 已完成（大陆上映待核实） |
+| 1 | 谍影重重 | 2002 | Doug Liman | Matt Damon | 8,213 | 已完成（大陆上映待核实） |
 | 2 | 谍影重重2 | 2004 | Paul Greengrass | Matt Damon | 8,850 | 已完成（大陆档期待核实） |
 | 3 | 谍影重重3 | 2007 | Paul Greengrass | Matt Damon | 8,964 | 已完成 |
 | 4 | 谍影重重4 | 2012 | Tony Gilroy | Jeremy Renner | 9,357 | 已完成 |
-| 5 | 谍影重重5 | 2016 | Paul Greengrass | Matt Damon | 8,545 | 已完成 |
+| 5 | 谍影重重5 | 2016 | Paul Greengrass | Matt Damon | 8,557 | 已完成 |
 
-合计约 **43,930 汉字**，参考资料 **80 条**。
+合计约 **43,940 汉字**，参考资料 **81 条**。
 
 ## 注意
 

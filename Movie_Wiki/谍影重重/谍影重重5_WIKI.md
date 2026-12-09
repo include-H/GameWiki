@@ -236,7 +236,7 @@ Vincent Cassel 的 Asset 几乎不解释自己。他戴着帽子、压低声音�
 
 ### 6.3 创作团队
 
-Paul Greengrass 担任导演、联合编剧与制片。他在 2004 年《谍影重重2》和 2007 年《谍影重重3》之后第三次执导 Bourne 电影；本片也是他与长期剪辑师 Christopher Rouse 第一次共同署名的 Bourne 剧本。Rouse 继续担任剪辑，Barry Ackroyd 担任摄影，John Powell 与 David Buckley 共同配乐，Paul Kirby 负责美术，Mark Bridges 负责服装，Daniel Hubbard 与 Francine Maisler 负责选角。制作公司包括 Universal Pictures、The Kennedy/Marshall Company、Captivate Entertainment 与 Pearl Street Films，发行由 Universal Pictures 负责。
+Paul Greengrass 担任导演、联合编剧与制片。他在 2004 年《谍影重重2》和 2007 年《谍影重重3》之后第三次执导 Bourne 电影；本片也是他与长期剪辑师 Christopher Rouse 第一次共同署名的 Bourne 剧本，剧本基于 Robert Ludlum 创作的 Bourne 角色。Rouse 继续担任剪辑，Barry Ackroyd 担任摄影，John Powell 与 David Buckley 共同配乐，Paul Kirby 负责美术，Mark Bridges 负责服装，Daniel Hubbard 与 Francine Maisler 负责选角。制作公司包括 Universal Pictures、The Kennedy/Marshall Company、Captivate Entertainment 与 Pearl Street Films，发行由 Universal Pictures 负责。
 
 ### 6.4 核心关系简述
 
@@ -298,3 +298,4 @@ Paul Greengrass 担任导演、联合编剧与制片。他在 2004 年《谍影�
 14. [神鬼認證：傑森包恩 — 維基百科](https://zh.wikipedia.org/wiki/%E7%A5%9E%E9%AC%BC%E8%AA%8D%E8%AD%89%EF%BC%9A%E5%82%91%E6%A3%AE%E5%8C%85%E6%81%A9)，检索于 2026-12-07。
 15. [Box Office: Matt’s Back With $60M Jason Bourne Debut — Rotten Tomatoes](https://editorial.rottentomatoes.com/article/box-office-jason-bourne-guns-down-60m-debut)，检索于 2026-12-07。
 16. [The Bourne Ultimatum — Box Office Mojo](https://www.boxofficemojo.com/title/tt0440963/)，检索于 2026-12-07。
+17. [Matt Damon’s Jason Bourne Return Officially Gets Update From Director — Collider](https://collider.com/jason-bourne-matt-damon-return-paul-greengrass-update)，检索于 2026-12-07。
